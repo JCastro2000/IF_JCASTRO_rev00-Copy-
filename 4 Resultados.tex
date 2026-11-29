@@ -358,13 +358,13 @@ El crecimiento de $\beta_j$ no es regular en todo el rango, sino que oscila entr
 \begin{figure}[H]
     \centering
     \includegraphics[width=1\textwidth]{Figuras/Figuras Resultados/gumbel_probability_paper.pdf}
-    \caption{Papel de probabilidad de Gumbel para cuatro velocidades representativas, (a) $6$~m/s, (b) $12$~m/s, (c) $18$~m/s y (d) $24$~m/s. El $R^2$ de cada panel mide la linealidad de los puntos empíricos.}
+    \caption{Papel de probabilidad de Gumbel para cuatro velocidades representativas, (a) $6$~m/s, (b) $12$~m/s, (c) $18$~m/s y (d) $24$~m/s. El $R^2$ de cada panel mide el ajuste de los puntos empíricos a la distribución de Gumbel, que en estas coordenadas se representa como una recta.}
     \label{fig:gumbel_pp}
 \end{figure}
 
 El papel de probabilidad es una representación en la que la distribución ajustada se convierte en una recta, de modo que la calidad del ajuste puede evaluarse a simple vista~\parencite{Gumbel1958}. Se construye aplicando a la función de distribución acumulada de Gumbel (Ec.~\ref{eq:gumbel_anexof}) la transformación $-\ln(-\ln(\Phi))$, que la reduce a $(F - \mu_j)/\beta_j$, una función lineal de la carga. El eje vertical de cada panel es esa variable reducida, y a cada uno de los máximos ordenados de menor a mayor se le asigna una probabilidad empírica de no excedencia $i/(n+1)$, con $i$ el orden del dato y $n$ el número de semillas de la velocidad, seis o quince. Si la distribución describe correctamente los datos, los puntos así construidos deben alinearse sobre la recta de pendiente $1/\beta_j$ que define el ajuste.
 
-Los cuatro paneles, que cubren el rango bajo, medio, alto y extremo del espectro operacional, presentan coeficientes de determinación $R^2$ entre $0{,}894$ y $0{,}970$, sin una tendencia clara con la velocidad.
+Los cuatro paneles, que cubren el rango bajo, medio, alto y extremo del espectro operacional, presentan coeficientes de determinación $R^2$ entre $0{,}894$ y $0{,}970$, sin una tendencia clara con la velocidad. El $R^2$ se calcula en las coordenadas transformadas, de modo que no indica que las cargas varíen linealmente, sino cuánto se acercan los máximos observados a la distribución de Gumbel ajustada.
 
 Con seis o quince puntos, el $R^2$ fluctúa entre velocidades aunque los datos provengan exactamente de una distribución de Gumbel. Las ocho velocidades de $10$ a $24$~m/s, que gobiernan la extrapolación, alcanzan valores entre $0{,}880$ y $0{,}969$. Solo la velocidad de $8$~m/s queda claramente por debajo, con $R^2 = 0{,}683$, pero sus máximos no superan $13{,}5$~kN$\cdot$m y su contribución a la probabilidad de excedencia de la carga característica es despreciable. Estos resultados respaldan el uso de la distribución de Gumbel para modelar los máximos.
 
