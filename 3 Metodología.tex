@@ -561,6 +561,15 @@ donde:
     \item $\gamma_{m5} = 1{,}00$, por caracterizarse la carga extrema en doce direcciones repartidas uniformemente, mediante los casos de carga direccionales de la Ec.~\ref{eq:P_k}~\parencite{IEC61400-5}.
 \end{itemize}
 
+El contraste con la Ec.~\ref{eq:uls_stress} se expresa con el factor de aprovechamiento de la Ec.~\ref{eq:eta_uls}, que vale la unidad cuando la tensión máxima alcanza exactamente la resistencia factoreada, y con su inverso, que indica por cuánto supera la tensión a esa resistencia:
+
+\begin{equation}
+    \eta_{\text{ULS}} = \frac{\sigma_{u,d}}{\sigma_{\max}}, \qquad \frac{1}{\eta_{\text{ULS}}} = \frac{\sigma_{\max}}{\sigma_{u,d}},
+    \label{eq:eta_uls}
+\end{equation}
+
+donde $\sigma_{\max}$ y $\sigma_{u,d}$ son las de la Ec.~\ref{eq:uls_stress}. La verificación se cumple con $\eta_{\text{ULS}} \geq 1$.
+
 \subsubsection{Verificación de fatiga}
 
 En la verificación de fatiga, los factores parciales se aplican sobre la amplitud de cada ciclo de tensión, según lo prescrito en la Sección 7.6.3.1 de la norma IEC 61400-1~\parencite*{IEC61400-1}, y se combinan en un único factor según la Ec.~\ref{eq:gamma_fat}:
