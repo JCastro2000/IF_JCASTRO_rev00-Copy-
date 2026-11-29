@@ -1124,12 +1124,12 @@ Las dos últimas separan las dos contribuciones de la carga, lo que ninguna corr
 
 La corrida de \textbf{calibración} hace lo contrario, aplica el perfil de fuerzas del caso gobernante del DLC 1.1 sin mayorar y sin aceleraciones. Con ella se determina el factor que convierte el momento flector en tensión (Ec.~\ref{eq:keff}), ya que las series temporales entregan momentos y la curva S-N se expresa en tensiones.
 
-\medskip
-\noindent\textbf{Verificación del montaje por equilibrio global.}
+\subsubsection{Verificación del montaje por equilibrio global}
+
 De cada corrida se extraen las reacciones de los dos apoyos en los tres ejes y se comprueba que su suma iguale la resultante de las cargas impuestas. Como las fuerzas aerodinámicas ingresan como cargas remotas y las inerciales las genera el solucionador a partir de la masa de cada elemento, un error de signo, de unidad o de punto de aplicación en cualquiera de las dos vías se manifiesta como un desbalance. En la corrida solo inercial, las reacciones divididas por la aceleración impuesta deben además entregar la misma masa en el eje de la gravedad y en el de la centrífuga.
 
-\medskip
-\noindent\textbf{Magnitudes instrumentadas.}
+\subsubsection{Magnitudes instrumentadas}
+
 De cada corrida se extraen las tensiones principales máxima y mínima en cuatro regiones, el manto, cada una de las dos almas y el vendaje de refuerzo, en lugar de un único máximo sobre el modelo. La separación indica qué elemento gobierna cada caso y distingue las zonas en que el valor corresponde al campo de tensión resuelto de aquellas en que depende de la discretización. Se instrumentan además las caras del manto contiguas a cada brazo, que dan una lectura en una posición fija entre mallas, a diferencia del máximo de una región, que cambia de elemento al refinar.
 
 \subsubsection{Discretización de la malla}
