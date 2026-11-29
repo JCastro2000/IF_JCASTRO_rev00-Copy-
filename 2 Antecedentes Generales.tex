@@ -103,7 +103,7 @@ La Figura~\ref{fig:vawt_hrotor} muestra la configuración general de la turbina 
     \label{fig:vawt_hrotor}
 \end{figure}
 
-A diferencia de las turbinas de eje horizontal, cuyas cargas aerodinámicas presentan variaciones relativamente suaves durante la operación nominal, las VAWT en plataformas flotantes introducen desafíos de diseño propios, ya que cada pala experimenta cambios periódicos en el ángulo de ataque y atraviesa repetidamente la estela generada por el propio rotor, mecanismos que dominan el campo de flujo y que los modelos cuasi-estacionarios no logran resolver~\parencite{Essahraoui2026}. En consecuencia, la determinación de las cargas de diseño requiere modelos aerodinámicos transitorios de mayor fidelidad~\parencite{Galinos2015}. Justificar esa exigencia de fidelidad requiere describir antes la geometría del rotor y la cinemática de la pala.
+A diferencia de las turbinas de eje horizontal, cuyas cargas aerodinámicas presentan variaciones suaves durante la operación nominal, las VAWT en plataformas flotantes introducen desafíos de diseño propios, ya que cada pala experimenta cambios periódicos en el ángulo de ataque y atraviesa repetidamente la estela generada por el propio rotor, mecanismos que dominan el campo de flujo y que los modelos cuasi-estacionarios no logran resolver~\parencite{Essahraoui2026}. En consecuencia, la determinación de las cargas de diseño requiere modelos aerodinámicos transitorios de mayor fidelidad~\parencite{Galinos2015}. Justificar esa exigencia de fidelidad requiere describir antes la geometría del rotor y la cinemática de la pala.
 
 \section{Principios aerodinámicos de las VAWT}
 \label{sec:aerodinamica}
@@ -748,7 +748,7 @@ Por último, la curva S-N se emplea en su forma factoreada, reduciendo la resist
 
 Una vez definidos el recurso eólico y las condiciones de diseño establecidas por la IEC 61400, resulta necesario emplear herramientas numéricas capaces de reproducir el comportamiento aerodinámico y estructural de la turbina bajo dichas condiciones. Esta sección presenta primero el panorama de los principales métodos disponibles, ordenados de menor a mayor fidelidad, y a continuación el programa QBlade y los submodelos que incorpora, por ser la herramienta sobre la que se apoya el desarrollo posterior. La selección del método y su configuración corresponden a decisiones metodológicas y se justifican en el Capítulo~3.
 
-Esa simulación representa un desafío computacional considerable por la naturaleza inestable de la aerodinámica de las \gls{vawt}, ya que, a diferencia de las \gls{hawt}, donde el flujo se aproxima de manera axial y el ángulo de ataque permanece relativamente constante, las palas de un H-rotor experimentan variaciones extremas y cíclicas del ángulo de ataque y atraviesan continuamente su propia estela turbulenta, cinemática que exige resolver fenómenos no lineales como el desprendimiento dinámico de la capa límite y la interacción pala-estela.
+Esa simulación representa un desafío computacional considerable por la naturaleza inestable de la aerodinámica de las \gls{vawt}, ya que, a diferencia de las \gls{hawt}, donde el flujo se aproxima de manera axial y el ángulo de ataque permanece casi constante, las palas de un H-rotor experimentan variaciones extremas y cíclicas del ángulo de ataque y atraviesan continuamente su propia estela turbulenta, cinemática que exige resolver fenómenos no lineales como el desprendimiento dinámico de la capa límite y la interacción pala-estela.
 
 \subsection{Métodos aerodinámicos}
 \label{sec:metodos_aerodinamicos}
@@ -1038,7 +1038,7 @@ Verificar la pala consiste, en esencia, en traducir esas solicitaciones en un es
 
 \subsection{Configuración estructural de una pala}
 
-Antes de discutir materiales conviene fijar la nomenclatura de los elementos que componen una pala, ya que de ellos depende cómo se reparten las tensiones. La sección transversal se organiza en dos partes con funciones distintas, según se ilustra en la Figura~\ref{fig:estructura_pala}: el contorno aerodinámico, formado por pieles relativamente delgadas que definen la forma del perfil pero no están dimensionadas para tomar por sí solas la flexión, y un elemento longitudinal interno en que estas se apoyan, un larguero o un conjunto de almas, que recorre la envergadura y absorbe una parte sustancial de la carga~\parencite{Brondsted2005}.
+Antes de discutir materiales conviene fijar la nomenclatura de los elementos que componen una pala, ya que de ellos depende cómo se reparten las tensiones. La sección transversal se organiza en dos partes con funciones distintas, según se ilustra en la Figura~\ref{fig:estructura_pala}: el contorno aerodinámico, formado por pieles delgadas que definen la forma del perfil pero no están dimensionadas para tomar por sí solas la flexión, y un elemento longitudinal interno en que estas se apoyan, un larguero o un conjunto de almas, que recorre la envergadura y absorbe una parte sustancial de la carga~\parencite{Brondsted2005}.
 
 \begin{figure}[H]
     \centering
