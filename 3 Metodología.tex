@@ -52,10 +52,10 @@ La norma IEC 61400-1~\parencite*{IEC61400-1} define la velocidad media anual ($V
 
     \item \textbf{Cálculo de la media aritmética:} Sobre la serie ya extrapolada a la altura del centro del rotor, se calcula la media mediante la Ec.~\ref{eq:media_aritmetica}:
     \begin{equation}
-        V_{ave} = \frac{1}{N} \sum_{i=1}^{N} V_i,
+        V_{ave} = \frac{1}{N_r} \sum_{i=1}^{N_r} V_i,
         \label{eq:media_aritmetica}
     \end{equation}
-    donde $V_i$ es cada uno de los $N$ registros horarios de velocidad de la serie extrapolada.
+    donde $V_i$ es cada uno de los $N_r$ registros horarios de velocidad de la serie extrapolada.
 
     \item \textbf{Velocidad de referencia:} A partir de la velocidad media anual ya extrapolada a la altura del centro del rotor ($V_{ave}$ a $z = 21{,}3$ m), se determina la velocidad de referencia ($V_{ref}$) definida en la Sección 6.3.1.1 de la norma IEC 61400-1~\parencite*{IEC61400-1} para la clasificación de emplazamientos, según la Ec.~\ref{eq:vave_vref}:
     \begin{equation}
@@ -63,19 +63,19 @@ La norma IEC 61400-1~\parencite*{IEC61400-1} define la velocidad media anual ($V
         \label{eq:vave_vref}
     \end{equation}
 
-    \item \textbf{Modelado de la distribución de probabilidad:} Sobre la serie ya extrapolada a la altura del centro del rotor, la distribución de probabilidad de frecuencias ($f_W$) de la velocidad del viento se modela mediante la distribución de Weibull descrita en la Sección~\ref{sec:distribucion_viento}, cuyo ajuste resume en dos parámetros la distribución del viento en el emplazamiento. Al tratarse de una evaluación sitio-específica sobre un registro histórico, y no de la adopción de una clase estándar, ambos parámetros se ajustan por máxima verosimilitud, en lugar de fijar $k = 2$ (valor que corresponde a la distribución de Rayleigh que la norma IEC 61400-1 supone para las clases estándar en su Sección 6.3.2.1~\parencite*{IEC61400-1}). El método de máxima verosimilitud escoge los valores de $k$ y $c$ que hacen más probable la serie efectivamente observada, esto es, los que maximizan la función de verosimilitud del conjunto de registros. Se prefiere al ajuste lineal sobre el papel de probabilidad de Weibull porque el estudio comparativo de~\textcite{Seguro2000} muestra que entrega estimadores más precisos y, a diferencia de aquel, no depende de la discretización de los datos en intervalos. La función de densidad de probabilidad se expresa según la Ec.~\ref{eq:weibull_pdf_general}:
+    \item \textbf{Modelado de la distribución de probabilidad:} Sobre la serie ya extrapolada a la altura del centro del rotor, la distribución de probabilidad de frecuencias ($f_W$) de la velocidad del viento se modela mediante la distribución de Weibull descrita en la Sección~\ref{sec:distribucion_viento}, cuyo ajuste resume en dos parámetros la distribución del viento en el emplazamiento. Al tratarse de una evaluación sitio-específica sobre un registro histórico, y no de la adopción de una clase estándar, ambos parámetros se ajustan por máxima verosimilitud, en lugar de fijar $k = 2$ (valor que corresponde a la distribución de Rayleigh que la norma IEC 61400-1 supone para las clases estándar en su Sección 6.3.2.1~\parencite*{IEC61400-1}). El método de máxima verosimilitud escoge los valores de $k$ y $C$ que hacen más probable la serie efectivamente observada, esto es, los que maximizan la función de verosimilitud del conjunto de registros. Se prefiere al ajuste lineal sobre el papel de probabilidad de Weibull porque el estudio comparativo de~\textcite{Seguro2000} muestra que entrega estimadores más precisos y, a diferencia de aquel, no depende de la discretización de los datos en intervalos. La función de densidad de probabilidad se expresa según la Ec.~\ref{eq:weibull_pdf_general}:
     \begin{equation}
-        f_W(V; k, c) = \frac{k}{c} \left( \frac{V}{c} \right)^{k-1} \exp\left[ -\left( \frac{V}{c} \right)^k \right],
+        f_W(V; k, C) = \frac{k}{C} \left( \frac{V}{C} \right)^{k-1} \exp\left[ -\left( \frac{V}{C} \right)^k \right],
     \label{eq:weibull_pdf_general}
     \end{equation}
-    donde $k$ es el parámetro de forma (adimensional) y $c$ el parámetro de escala (m/s), ambos determinados a la altura del centro del rotor. La estimación por máxima verosimilitud sobre los $N$ registros $V_i$ de la serie resuelve primero el parámetro de forma como raíz de la Ec.~\ref{eq:weibull_mle_k}, que no admite solución explícita y se obtiene por iteración numérica:
+    donde $k$ es el parámetro de forma (adimensional) y $C$ el parámetro de escala (m/s), ambos determinados a la altura del centro del rotor. La estimación por máxima verosimilitud sobre los $N_r$ registros $V_i$ de la serie resuelve primero el parámetro de forma como raíz de la Ec.~\ref{eq:weibull_mle_k}, que no admite solución explícita y se obtiene por iteración numérica:
     \begin{equation}
-        \frac{\sum_{i=1}^{N} V_i^{\,k} \ln V_i}{\sum_{i=1}^{N} V_i^{\,k}} - \frac{1}{k} - \frac{1}{N} \sum_{i=1}^{N} \ln V_i = 0,
+        \frac{\sum_{i=1}^{N_r} V_i^{\,k} \ln V_i}{\sum_{i=1}^{N_r} V_i^{\,k}} - \frac{1}{k} - \frac{1}{N_r} \sum_{i=1}^{N_r} \ln V_i = 0,
         \label{eq:weibull_mle_k}
     \end{equation}
     y a partir de ese valor obtiene el parámetro de escala por sustitución directa, según la Ec.~\ref{eq:weibull_mle_c}:
     \begin{equation}
-        c = \left( \frac{1}{N} \sum_{i=1}^{N} V_i^{\,k} \right)^{1/k}.
+        C = \left( \frac{1}{N_r} \sum_{i=1}^{N_r} V_i^{\,k} \right)^{1/k}.
         \label{eq:weibull_mle_c}
     \end{equation}
 \end{enumerate}
@@ -167,7 +167,7 @@ La norma IEC 61400-1~\parencite*{IEC61400-1} incluye la temperatura y la densida
 La viscosidad dinámica se calcula mediante la ley de Sutherland~\parencite{Sutherland1893}, correlación de referencia para la dependencia de la viscosidad de un gas con la temperatura y de uso estándar para el aire~\parencite{White2006}, según la Ec.~\ref{eq:sutherland}:
 
 \begin{equation}
-    \mu = \mu_0 \frac{T_0 + C}{T + C} \left( \frac{T}{T_0} \right)^{3/2},
+    \mu = \mu_0 \frac{T_0 + S}{T + S} \left( \frac{T}{T_0} \right)^{3/2},
     \label{eq:sutherland}
 \end{equation}
 
@@ -176,7 +176,7 @@ donde:
     \item $T$ es la temperatura del aire (K).
     \item $\mu_0 = 1{,}7894 \times 10^{-5}$ kg/(m·s) es la viscosidad del aire en las condiciones de la atmósfera estándar a nivel del mar~\parencite{Anderson2016}.
     \item $T_0 = 288{,}16$ K es la temperatura de esa misma condición, que junto con $\mu_0$ constituye el punto de referencia de la correlación~\parencite{Anderson2016}.
-    \item $C = 110{,}4$ K es la constante de Sutherland para el aire~\parencite{White2006}.
+    \item $S = 110{,}4$ K es la constante de Sutherland para el aire~\parencite{White2006}.
 \end{itemize}
 
 La densidad del aire se calcula mediante la ecuación de estado de los gases ideales~\parencite{Anderson2016}, aplicable al aire en el rango de presiones y temperaturas del emplazamiento, con $P_{atm} = 101325$ Pa ($1$ atm), valor de la presión atmosférica a nivel del mar según la atmósfera estándar~\parencite{Anderson2016}, de acuerdo con la Ec.~\ref{eq:densidad_aire}:
