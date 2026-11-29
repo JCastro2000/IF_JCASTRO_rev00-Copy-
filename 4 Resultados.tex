@@ -532,16 +532,16 @@ Definidas las cargas globales de ambos casos últimos, resta distribuirlas a lo 
 
 Cada panel recorre la envergadura desde la base de la pala ($z = 0$) hasta su extremo superior ($z = 23$~m). El panel (a) corresponde a la componente normal a la cuerda, $F_{d,n}$, y el (b) a la componente en el sentido de la cuerda, $F_{d,t}$. Las líneas verticales punteadas marcan las dos conexiones con los brazos, en $z = 5$ y $z = 18$~m, que separan los dos tramos en voladizo del vano central.
 
-\medskip
-\noindent\textbf{Los dos sentidos de la carga normal.}
+\subsection{Los dos sentidos de la carga normal}
+
 Los perfiles conservan el signo que entrega la simulación, y ese signo obliga a distinguir dos estados de carga que la extrapolación trata por separado. En el sistema local de la pala, la fuerza normal es positiva cuando apunta hacia el eje del rotor (Figura~\ref{fig:ejes_locales}).
 
 La dirección de mayor momento de diseño, $\varphi_k = 90^\circ$, corresponde a un instante de carga normal positiva en las 21 estaciones, esto es, dirigida hacia el eje. Esa carga se opone a la fuerza centrífuga, que apunta hacia afuera, de modo que el extremo aerodinámico puede aliviar el estado combinado en lugar de agravarlo. El mayor momento aerodinámico no tiene por qué producir, entonces, la mayor tensión en la pala.
 
 Por esa razón la verificación recorre las doce direcciones de la Sección~\ref{sec:anexo_f} y no solo la de mayor momento. Las direcciones de carga normal hacia afuera seleccionan instantes en que esa carga se suma a la centrífuga, y de ellas proviene el segundo perfil de cada caso, el de $\varphi_k = 270^\circ$, representado en rojo en la Figura~\ref{fig:comparacion_fuerzas_dlc}. Su magnitud es menor, con una fuerza normal integrada de $136{,}0$~kN frente a los $157{,}7$~kN del perfil hacia el eje en el DLC 1.1, pero la combinación con la carga inercial decide cuál gobierna, y esa comparación se resuelve en el modelo estructural (Sección~\ref{sec:resultados_fem}). La consecuencia es general para los rotores de eje vertical, en los que la carga centrífuga es permanente y de signo fijo mientras que la aerodinámica cambia de sentido a lo largo de cada revolución. Verificar solo el instante de mayor momento aerodinámico dejaría fuera la combinación más desfavorable.
 
-\medskip
-\noindent\textbf{Forma de las distribuciones.}
+\subsection{Forma de las distribuciones}
+
 La componente normal domina el estado de carga en los cuatro perfiles, ya que su cociente con la tangencial se mantiene entre $5{,}1$ y $7{,}7$ a lo largo del vano central en el perfil gobernante del DLC 1.1, y entre $6{,}3$ y $8{,}6$ en el del DLC 1.3. Ese predominio es el esperable en un perfil con flujo adherido, donde la sustentación, perpendicular a la cuerda, supera con holgura a la fuerza en el sentido de la cuerda.
 
 Las distribuciones concentran la carga en la región media y alta de la pala y decaen hacia ambos extremos, pero difieren en la forma de ese decaimiento. El perfil gobernante del DLC 1.1 alcanza su máximo en $z = 11{,}5$~m, en el centro del vano, mientras que el del DLC 1.3 lo hace en $z = 13{,}2$~m y se mantiene más plano, con una variación del $30\%$ a lo largo del vano central frente al $45\%$ del DLC 1.1. La diferencia proviene de cómo se construye cada perfil. El del DLC 1.1 es un único instante de una única realización, de modo que conserva la distribución espacial que la simulación entrega en ese momento, con su máximo en una posición concreta. El del DLC 1.3 promedia estación por estación los perfiles compañeros de las seis semillas, cada uno tomado en el instante de máxima solicitación de su propia realización (Sección~\ref{sec:anexo_dlc13}), y como esos seis instantes corresponden a azimuts y campos de viento distintos, el promedio atenúa los rasgos propios de cada uno y entrega una distribución más uniforme.
@@ -595,16 +595,16 @@ Ambos estudios se ejecutan para el DLC 1.1 en su dirección gobernante, sobre el
     \label{fig:convergencia_malla}
 \end{figure}
 
-\medskip
-\noindent\textbf{Convergencia del autovalor de pandeo.}
+\subsubsection{Convergencia del autovalor de pandeo}
+
 La Sección 6.6.5.6 de la IEC 61400-5 exige que el autovalor no varíe más de un $5\%$ al duplicar la densidad de malla~\parencite*{IEC61400-5}. El primer modo se desplaza un $-0{,}83\%$ entre $50$ y $25$~mm y un $-0{,}08\%$ entre $35$ y $18$~mm, y su variación acumulada en todo el barrido es del $1{,}76\%$, sin que ningún paso sucesivo supere el $1{,}7\%$ en valor absoluto (Figura~\ref{fig:convergencia_malla}b), de modo que se adopta el valor de la malla de $18$~mm sin corrección asintótica. La localización de los modos sobre la pala se examina en la Sección~\ref{sec:verif_estabilidad}.
 
-\medskip
-\noindent\textbf{Convergencia de la tensión.}
+\subsubsection{Convergencia de la tensión}
+
 El máximo sobre una región no converge de forma monótona, porque al refinar el pico cambia de elemento aunque el campo esté resuelto, de modo que se exige que la variación entre las dos mallas más finas (último porcentaje de cada serie en la Figura~\ref{fig:convergencia_malla}) sea inferior al $5\%$~\parencite{Qin2026,Hameed2015,Boudounit2020}. El manto, las dos almas y la sección del apoyo inferior lo satisfacen, con bandas de entre el $5$ y el $13\%$ a lo largo del barrido (diferencia entre el máximo y el mínimo de las cuatro mallas referida a su media, Tabla~\ref{tab:convergencia_malla}), y el valor del manto en la malla más fina, $187{,}09$~MPa, es el que gobierna la verificación de resistencia. La sonda del vendaje también lo cumple en el último paso, pero varía un $22{,}99\%$ en todo el barrido y casi un $20\%$ entre $35$ y $25$~mm, comportamiento propio de un concentrador que depende de la malla, por lo que se trata por separado. La malla de $18$~mm es la primera en que se cumplen a la vez el criterio de tensión y el del autovalor, y por eso se adopta como malla de trabajo.
 
-\medskip
-\noindent\textbf{Tratamiento de la sonda del vendaje.}
+\subsubsection{Tratamiento de la sonda del vendaje}
+
 Su máximo se localiza en la transición de espesor, donde el refuerzo termina escalonando capas hasta el manto (Sección~\ref{sec:seccion_caracteristica}). Esa terminación es un concentrador real. La norma IEC 61400-5 la incluye entre los detalles a ensayar a nivel de elemento en su Sección 6.1.2 y condiciona a ese ensayo la reducción de $\gamma_{m3}$ en su Sección 6.6.5.2~\parencite*{IEC61400-5}. El modelo no entrega su magnitud, ya que discretiza la transición en dos escalones. En el escalón más delgado, de $2{,}6$~mm, el vendaje comparte además nodos y deformación de membrana con el manto, de modo que su tensión tiende a la de aquel con independencia de su propio espesor. Su valor no se emplea por tanto en la verificación, y el punto corresponde a las solicitaciones interlaminares de la Sección 6.6.5.8 de la norma~\parencite{IEC61400-5}, cuya verificación exige una resistencia de adherencia de la que no se dispone y queda fuera del alcance, sin alterar el veredicto de resistencia, que gobierna el manto.
 
 La malla definitiva, de $18$~mm de tamaño de cara, comprende $219\,169$ elementos y $216\,967$ nodos, y presenta una calidad de elemento media (\textit{element quality}) de $0{,}99287$ con una desviación estándar de $0{,}0296$. Esta métrica de Ansys toma el valor $1$ para un elemento de forma ideal, por lo que la media obtenida indica que la práctica totalidad de los elementos conserva una geometría próxima a la óptima.
