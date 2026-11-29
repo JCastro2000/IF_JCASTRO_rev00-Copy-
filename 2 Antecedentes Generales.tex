@@ -242,6 +242,15 @@ Este parámetro controla la posición del máximo de $C_p$ en función del TSR. 
 
 Conviene advertir que la literatura emplea dos convenciones para esta magnitud. La adoptada en este trabajo, $\sigma = Nc/R$, es la de \textcite{Essahraoui2026}, mientras que otros autores la refieren al diámetro del rotor, $\sigma_d = Nc/d$~\parencite{Rezaeiha2018,Miller2021}, definición que para una misma geometría arroja la mitad del valor anterior. Cualquier contraste de solidez con datos de la literatura exige, por tanto, verificar previamente cuál de las dos definiciones emplea la fuente.
 
+\textcite{Rezaeiha2018} cuantifican la dependencia entre la solidez y el TSR óptimo mediante una correlación ajustada a simulaciones CFD propias y a otros cuatro conjuntos de datos experimentales de rotores H-Darrieus, y la proponen como primera aproximación para la etapa inicial de diseño (Ec.~\ref{eq:lambda_opt_solidez}):
+
+\begin{equation}
+    \lambda_{opt} = 2{,}693\,\sigma_d^{-0{,}329} - 1{,}605
+    \label{eq:lambda_opt_solidez}
+\end{equation}
+
+donde $\sigma_d$ es la solidez referida al diámetro del rotor.
+
 \subsection{Velocidad de punta y carga centrífuga}
 \label{sec:vtip}
 
