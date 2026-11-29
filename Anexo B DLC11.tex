@@ -303,3 +303,49 @@ for k in range(len(TH)):
 \end{pycode}
 
 Los doce casos resultantes se resuelven en el modelo estructural, y la distribución del caso gobernante se recoge en las tablas del Anexo~\ref{anexo:fuerzas}.
+
+\subsection*{Series de fuerza de simulaciones representativas}
+
+Las Figuras~\ref{fig:anexo_serie_1} a~\ref{fig:anexo_serie_6} muestran la serie de fuerza ya depurada de una simulación por cada velocidad de viento, una vez descartados los $50$~s iniciales y conservada la ventana útil de $600$~s, por lo que el eje horizontal de las series completas va de $50$ a $650$~s. Se grafican las sumas sobre la envergadura de la fuerza normal $F_n$ y de la tangencial $F_t$, con el signo del sistema local de la pala, y la fuerza total $F_{tot}$, que es la suma sobre la envergadura de la norma euclídea de las dos componentes en cada estación. De las semillas de cada velocidad se tomó aquella cuyo máximo de $F_{tot}$ es el mediano, de modo que la simulación no sea ni la más ni la menos exigente de su grupo. Con seis semillas, que son las de las velocidades bajo $10$~m/s, se tomó la tercera en orden de carga. El panel de la derecha de cada fila amplía un tramo de $25$~s centrado en el máximo de la serie, en el que se distingue el ciclo de cada vuelta del rotor. A $22$ y $24$~m/s resultó representativa la misma semilla, y como cada número de semilla genera la misma realización turbulenta en todas las velocidades, ambas series comparten el patrón de fluctuación y difieren en su amplitud.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=\textwidth]{Figuras/Figuras Anexos/anexo_serie_fuerza_1.pdf}
+    \caption{Series de fuerza integrada para $V = 2$ y $4$~m/s, serie completa (a), (c) y ampliación (b), (d).}
+    \label{fig:anexo_serie_1}
+\end{figure}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=\textwidth]{Figuras/Figuras Anexos/anexo_serie_fuerza_2.pdf}
+    \caption{Series de fuerza integrada para $V = 6$ y $8$~m/s, serie completa (a), (c) y ampliación (b), (d).}
+    \label{fig:anexo_serie_2}
+\end{figure}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=\textwidth]{Figuras/Figuras Anexos/anexo_serie_fuerza_3.pdf}
+    \caption{Series de fuerza integrada para $V = 10$ y $12$~m/s, serie completa (a), (c) y ampliación (b), (d).}
+    \label{fig:anexo_serie_3}
+\end{figure}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=\textwidth]{Figuras/Figuras Anexos/anexo_serie_fuerza_4.pdf}
+    \caption{Series de fuerza integrada para $V = 14$ y $16$~m/s, serie completa (a), (c) y ampliación (b), (d).}
+    \label{fig:anexo_serie_4}
+\end{figure}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=\textwidth]{Figuras/Figuras Anexos/anexo_serie_fuerza_5.pdf}
+    \caption{Series de fuerza integrada para $V = 18$ y $20$~m/s, serie completa (a), (c) y ampliación (b), (d).}
+    \label{fig:anexo_serie_5}
+\end{figure}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=\textwidth]{Figuras/Figuras Anexos/anexo_serie_fuerza_6.pdf}
+    \caption{Series de fuerza integrada para $V = 22$ y $24$~m/s, serie completa (a), (c) y ampliación (b), (d).}
+    \label{fig:anexo_serie_6}
+\end{figure}

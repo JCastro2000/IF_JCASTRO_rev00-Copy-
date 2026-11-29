@@ -4,12 +4,11 @@ Este anexo reúne la solicitación completa de entrada del modelo de elementos f
 modo que baste con él para reproducirla. Las corridas que describe la
 Sección~\ref{sec:corridas_fem} se reducen aquí a cuatro estados de carga, los dos de
 resistencia última y los dos que separan las contribuciones de la carga, ya que el
-barrido de malla comparte la solicitación del DLC 1.1 y difiere únicamente en la
-discretización. La Tabla~\ref{tab:anexo_entradas_fem} resume los cuatro estados, con las
-aceleraciones inerciales que cada uno impone y las fuerzas aerodinámicas integradas de su
-caso gobernante. Las tablas siguientes entregan el detalle por estación de los tres que
-llevan carga aerodinámica y, al final, las fuerzas de los doce casos direccionales de los
-dos estados de resistencia última.
+barrido de malla comparte la solicitación del DLC 1.1. La
+Tabla~\ref{tab:anexo_entradas_fem} resume los cuatro estados, con sus aceleraciones
+inerciales y las fuerzas aerodinámicas integradas de su caso gobernante. Las tablas
+siguientes detallan por estación los tres que llevan carga aerodinámica y, al final, los
+doce casos direccionales de los dos estados de resistencia última.
 
 Los dos estados de resistencia última corresponden a la dirección de carga
 gobernante entre las doce de la Ec.~\ref{eq:P_k}, $\varphi_k = 270^\circ$, y llevan la
@@ -181,9 +180,10 @@ las de las tablas anteriores, y cada caso lleva las aceleraciones mayoradas de s
 límite último (Tabla~\ref{tab:anexo_entradas_fem}). En el modelo, la componente normal se
 ingresa como fuerza remota según $Z$ y la tangencial con signo cambiado según $X$. Como
 cada dirección considera solo los instantes cuyo momento apunta dentro de $\pm 15^\circ$
-de ella (Sección~\ref{sec:anexo_f}), las fuerzas son apreciables únicamente en $60^\circ$,
-$90^\circ$ y $270^\circ$, y en las demás direcciones resultan pequeñas frente a las de
-esas tres.
+de ella (Sección~\ref{sec:anexo_f}), las fuerzas normales alcanzan del orden de
+$10^4$~N en $60^\circ$, $90^\circ$ y $270^\circ$. En las demás direcciones no superan
+$3\,100$~N en valor absoluto, que corresponde a $180^\circ$ en el DLC 1.1 y equivale a
+cerca de un cuarto del máximo de $270^\circ$.
 
 \begin{table}[H]
     \centering

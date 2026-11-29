@@ -117,7 +117,7 @@ TH = 2.0 * np.pi * np.arange(12) / 12
 
 \subsection*{Calibración de la relación momento-tensión}
 
-Bajo la hipótesis de comportamiento elástico lineal del material hasta rotura, la parte aerodinámica de la tensión en el punto crítico es proporcional al momento flector. La constante de proporcionalidad se obtiene de las corridas del modelo de elementos finitos, lo que evita repetir el cálculo estructural para cada uno de los millones de ciclos del espectro. La contribución inercial no escala con el momento aerodinámico, de modo que la calibración emplea la corrida con cargas aerodinámicas únicamente y la tensión inercial, leída en el mismo punto, se reincorpora después como nivel constante de la historia.
+Bajo la hipótesis de comportamiento elástico lineal del material hasta rotura, la constante que relaciona el momento con la tensión aerodinámica en el punto crítico se obtiene de las corridas del modelo de elementos finitos, lo que evita repetir el cálculo estructural para cada uno de los millones de ciclos del espectro. La contribución inercial no escala con el momento aerodinámico, de modo que la calibración emplea la corrida con cargas aerodinámicas únicamente y la tensión inercial, leída en el mismo punto, se reincorpora después como nivel constante de la historia.
 
 \begin{pycode}
 # fn_k, ft_k son las fuerzas por estación del caso direccional de
@@ -141,7 +141,7 @@ K_AERO = SIGMA_AERO / M_res_k                         # [MPa/(kN*m)]
 
 \subsection*{Corrección por tensión media, curva S-N y conteo de ciclos}
 
-La Sección 7.6.3.1 de la IEC 61400-1 exige que el daño considere el rango cíclico y la tensión media. Como la rotación impone una tensión media elevada, cada ciclo se reduce primero a su amplitud equivalente a media nula mediante el diagrama de Goodman.
+Como la rotación impone una tensión media elevada, cada ciclo se reduce primero a su amplitud equivalente a media nula mediante el diagrama de Goodman.
 
 \begin{pycode}
 def amplitud_equivalente(sigma_a, sigma_m):

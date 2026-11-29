@@ -363,10 +363,11 @@ MannTurb64  <prefijo>  <alpha_epsilon>  <L>  <Gamma>  <semilla>
             <Nx>  <Ny>  <Nz>  <dx>  <dy>  <dz>  <compensacion_alta_frecuencia>
 \end{cfgcode}
 
-\noindent De esos argumentos, el único que cambia con cada caso es
-\texttt{alpha\_epsilon}, el parámetro de intensidad del tensor espectral, que se obtiene
+\noindent De esos argumentos, con cada caso cambian \texttt{alpha\_epsilon} y la
+semilla. El primero es el parámetro de intensidad del tensor espectral, que se obtiene
 de la desviación estándar representativa de la velocidad y del modelo de turbulencia
-empleado (Secciones~\ref{sec:ntm} y~\ref{sec:campo_turbulento}). La escala de longitud y
+empleado (Secciones~\ref{sec:ntm} y~\ref{sec:campo_turbulento}), y la segunda
+distingue cada realización. La escala de longitud y
 el parámetro de anisotropía son los de la Sección~\ref{sec:modelo_mann}, y los dos
 modelos de turbulencia emplean bloques de semillas disjuntos, de manera que ninguna
 realización del modelo normal coincida con una del extremo. Los argumentos restantes fijan
