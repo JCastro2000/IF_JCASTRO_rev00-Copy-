@@ -680,9 +680,24 @@ El máximo, de $287{,}8$~mm, ocurre en el centro del vano entre las dos conexion
 
 \subsubsection{DLC 1.3}
 
-El DLC 1.3 conserva el patrón de tensiones del DLC 1.1 y resulta menos exigente en tensiones y en el desplazamiento del vano (Tabla~\ref{tab:resumen_uls}). La tensión principal máxima vuelve a localizarse en la terminación del refuerzo de las conexiones, lo que confirma que la ubicación de la sección crítica no depende del caso de carga. La compresión es de magnitud comparable a la del DLC 1.1, y el desplazamiento máximo también ocurre en el centro del vano.
+El DLC 1.3 conserva el patrón de tensiones del DLC 1.1 y resulta menos exigente en tensiones y en el desplazamiento del vano (Tabla~\ref{tab:fem_dlc13}). La tensión principal máxima vuelve a localizarse en la terminación del refuerzo de las conexiones, lo que confirma que la ubicación de la sección crítica no depende del caso de carga. La compresión es de magnitud comparable a la del DLC 1.1, y el desplazamiento máximo también ocurre en el centro del vano.
 
-Que la tensión máxima y el desplazamiento resulten menores que en el DLC 1.1 es coherente con que su carga sea menor, con una fuerza normal integrada de $113{,}3$~kN (Tabla~\ref{tab:anexo_entradas_fem}) frente a los $136{,}0$~kN del DLC 1.1 en la dirección de $270^\circ$ (Sección~\ref{sec:comparacion_dlc}), y con la distribución de las fuerzas. Ambos casos se resuelven con idénticas condiciones de borde y difieren, además del perfil de carga por estación, en las aceleraciones, mayoradas por el factor parcial de cada uno (Tabla~\ref{tab:corridas_fem}). El DLC 1.1, extraído de un único instante de la simulación, concentra mayor carga en el vano central entre apoyos, cuya flexión solicita las conexiones y produce la flecha máxima del vano. El DLC 1.3, construido como media de máximos por estación, distribuye la carga de forma más suave hacia los voladizos (Sección~\ref{sec:comparacion_dlc}), lo que se refleja en una tracción, una compresión y un desplazamiento un $7{,}6$, un $6{,}9$ y un $9{,}4\%$ menores, respectivamente.
+\begin{table}[H]
+    \centering
+    \caption{Resultados del modelo de elementos finitos para el caso gobernante de cada DLC, $\varphi_k = 270^\circ$.}
+    \label{tab:fem_dlc13}
+    \begin{tabular}{lccc}
+        \hline
+        \textbf{Magnitud} & \textbf{DLC 1.1} & \textbf{DLC 1.3} & \textbf{Diferencia} \\
+        \hline
+        Tensión principal máxima, $\sigma_{1,\max}$ (MPa) & $187{,}09$ & $172{,}78$ & $-7{,}6\%$ \\
+        Tensión principal mínima, $\sigma_{3,\min}$ (MPa) & $-180{,}20$ & $-167{,}81$ & $-6{,}9\%$ \\
+        Desplazamiento máximo del vano, $\delta_{\max}$ (m) & $0{,}288$ & $0{,}261$ & $-9{,}4\%$ \\
+        \hline
+    \end{tabular}
+\end{table}
+
+Que la tensión máxima y el desplazamiento resulten menores que en el DLC 1.1 es coherente con que su carga sea menor, con una fuerza normal integrada de $113{,}3$~kN (Tabla~\ref{tab:anexo_entradas_fem}) frente a los $136{,}0$~kN del DLC 1.1 en la dirección de $270^\circ$ (Sección~\ref{sec:comparacion_dlc}), y con la distribución de las fuerzas. Ambos casos se resuelven con idénticas condiciones de borde y difieren, además del perfil de carga por estación, en las aceleraciones, mayoradas por el factor parcial de cada uno (Tabla~\ref{tab:corridas_fem}). El DLC 1.1, extraído de un único instante de la simulación, concentra mayor carga en el vano central entre apoyos, cuya flexión solicita las conexiones y produce la flecha máxima del vano. El DLC 1.3, construido como media de máximos por estación, distribuye la carga de forma más suave hacia los voladizos (Sección~\ref{sec:comparacion_dlc}), lo que se refleja en las diferencias de la Tabla~\ref{tab:fem_dlc13}, mayores en el desplazamiento que en las tensiones.
 
 \subsubsection{Contribución de las cargas inerciales}
 \label{sec:solo_inercial}
