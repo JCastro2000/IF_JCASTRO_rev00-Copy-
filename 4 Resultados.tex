@@ -815,7 +815,7 @@ La sección crítica es la conexión con el brazo superior, $z_{crit} = 18$~m, e
 
 \begin{table}[H]
     \centering
-    \caption{Corridas del modelo de elementos finitos empleadas en la evaluación de fatiga y variable que entrega cada una en el punto crítico, $z_{crit} = 18$~m (Ecs.~\ref{eq:sigma_from_M} y~\ref{eq:keff}).}
+    \caption{Corridas del modelo de elementos finitos usadas en la evaluación de fatiga, diferencias entre ellas y variable que entrega cada una en el punto crítico, $z_{crit} = 18$~m (Ecs.~\ref{eq:sigma_from_M} y~\ref{eq:keff}).}
     \label{tab:calibracion_fatiga}
     \begin{tabular}{>{\raggedright\arraybackslash}p{2.6cm}>{\raggedright\arraybackslash}p{3.3cm}cccc}
         \hline
@@ -824,8 +824,10 @@ La sección crítica es la conexión con el brazo superior, $z_{crit} = 18$~m, e
         Caso del máximo & DLC 1.1, $\varphi_k = 270^\circ$ & Sí & $1{,}25$ & $\sigma_{1,\max}$ & $185{,}73$~MPa \\
         Calibración & DLC 1.1, $\varphi_k = 270^\circ$ & No & $1{,}00$ & $\sigma_{aero}$ & $68{,}60$~MPa \\
         Solo inercial & Ninguna & Sí & $1{,}00$ & $\sigma_{in}$ & $80{,}47$~MPa \\
-        --- & Perfil de la calibración & --- & $1{,}00$ & $M_{res,cal}$ & $66{,}60$~kN$\cdot$m \\
         \hline
+        \multicolumn{6}{c}{\textit{Factor momento-tensión}} \\
+        \hline
+        \multicolumn{4}{l}{Momento resultante del perfil de calibración} & $M_{res,cal}$ & $66{,}60$~kN$\cdot$m \\
         \multicolumn{4}{l}{Factor momento-tensión, Ec.~\ref{eq:keff}} & $K_{aero}$ & $1{,}030$~MPa/(kN$\cdot$m) \\
         \hline
     \end{tabular}
